@@ -1,9 +1,4 @@
-
-***
-
 # Getting Started
-
-***
 
 # Concepts and Conventions
 
@@ -11,22 +6,14 @@
 
 ## Sorted Folder Structure
 
-***
-
 # Manual Sorting
 
 ## Manual Sorting Setup
 
-***
-
 # Settings
-
-***
 
 # AutoSort
 
 ## AutoSort Settings
 
 ## AutoSort Setup
-
-***
