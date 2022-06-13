@@ -4,7 +4,7 @@
 
 # Concepts and Conventions
 
-## How Date Taken Is Read and Updated
+## [How Date Taken Is Read and Updated](https://github.com/ellman12/Graphical-Photo-Organizer/wiki/How-Date-Taken-Is-Read-and-Updated)
 
 ## [Sorted Folder Structure](https://github.com/ellman12/Graphical-Photo-Organizer/wiki/Sorted-Folder-Structure)
 
