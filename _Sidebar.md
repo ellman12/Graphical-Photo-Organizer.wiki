@@ -4,7 +4,7 @@
 
 ## How Date Taken Is Read and Updated
 
-## Sorted Folder Structure
+## [Sorted Folder Structure](https://github.com/ellman12/Graphical-Photo-Organizer/wiki/Sorted-Folder-Structure)
 
 # Manual Sorting
 
