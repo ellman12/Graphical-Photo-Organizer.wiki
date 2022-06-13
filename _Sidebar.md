@@ -4,8 +4,6 @@
 
 # Concepts and Conventions
 
-***
-
 ## How Date Taken Is Read and Updated
 
 ## Sorted Folder Structure
@@ -27,3 +25,5 @@
 ## AutoSort Settings
 
 ## AutoSort Setup
+
+***
