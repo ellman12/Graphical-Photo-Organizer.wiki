@@ -10,7 +10,7 @@
 
 ## Manual Sorting Setup
 
-# Settings
+# GPO Settings
 
 # AutoSort
 
