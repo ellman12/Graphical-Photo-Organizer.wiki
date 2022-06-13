@@ -6,10 +6,10 @@
 
 # Manual Sorting
 
-## Basic Setup
+## Manual Sorting Setup
 
 # Settings
 
 # AutoSort
 
-## Basic Setup
+## AutoSort Setup
