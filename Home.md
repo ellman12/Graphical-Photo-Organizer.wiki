@@ -1,4 +1,4 @@
-Welcome to the Graphical Photo Organizer wiki!
+Welcome to the Graphical Photo Organizer Wiki!
 
 Graphical Photo Organizer (GPO) is a powerful utility to sort and organize messy folders of photos and videos. It allows you to sort items either one at a time, or automatically.<br>
 ![image](https://user-images.githubusercontent.com/56001219/173248843-880b537f-6e99-4e51-bb68-841806262cdb.png)
