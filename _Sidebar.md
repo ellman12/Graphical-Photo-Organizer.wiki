@@ -2,18 +2,18 @@
 
 # Concepts and Conventions
 
-### How Date Taken Is Read and Updated
+## How Date Taken Is Read and Updated
 
-### Sorted Folder Structure
+## Sorted Folder Structure
 
 # Manual Sorting
 
-### Manual Sorting Setup
+## Manual Sorting Setup
 
 # Settings
 
 # AutoSort
 
-### AutoSort Setup
+## AutoSort Setup
 
-#### AutoSort Settings
+### AutoSort Settings
