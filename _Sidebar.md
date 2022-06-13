@@ -1,6 +1,6 @@
 # [Home](https://github.com/ellman12/Graphical-Photo-Organizer/wiki/Home)
 
-# Getting Started
+# [Getting Started](https://github.com/ellman12/Graphical-Photo-Organizer/wiki/Getting-Started)
 
 # Concepts and Conventions
 
