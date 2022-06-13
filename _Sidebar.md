@@ -16,7 +16,7 @@
 
 ## General Settings
 
-# [AutoSort Settings](https://github.com/ellman12/Graphical-Photo-Organizer/wiki/AutoSort-Settings)
+## [AutoSort Settings](https://github.com/ellman12/Graphical-Photo-Organizer/wiki/AutoSort-Settings)
 
 # AutoSort
 
