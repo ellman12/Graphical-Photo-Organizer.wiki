@@ -8,7 +8,7 @@ Where...<br>
 `MMMM` is the full name of the month, like 'January'.<br>
 `d` is the day of the month without a leading 0. I.e., 1-31.<br>
 
-If an item doesn't have a Date Taken, it gets sent to the `Unknown Date Taken` folder, which is located alongside the year folders.<br>
+If an item doesn't have a Date Taken, it gets sent to the `Unknown Date Taken` folder, which is located alongside the year folders. There are no other folders inside the `Unknown Date Taken` folder.<br>
 ![image](https://user-images.githubusercontent.com/56001219/173249817-dd167f7b-56c2-4ece-a26e-058fc0b88c90.png)
 
 An example of where files could get sent when sorted.<br>
