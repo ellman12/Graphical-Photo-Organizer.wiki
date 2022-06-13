@@ -1,3 +1,5 @@
+# [Home](https://github.com/ellman12/Graphical-Photo-Organizer/wiki/Home)
+
 # Getting Started
 
 # Concepts and Conventions
