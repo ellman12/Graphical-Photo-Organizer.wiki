@@ -1,16 +1,14 @@
 # Getting Started
 
-# Sorting Concepts and Conventions
+# Concepts and Conventions
 
-## Unknown Date Taken Folder
+## How Date Taken Is Read and Updated
 
 # Manual Sorting
 
 ## Basic Setup
 
 # Settings
-
-## Updating Date Taken Metadata
 
 # AutoSort
 
