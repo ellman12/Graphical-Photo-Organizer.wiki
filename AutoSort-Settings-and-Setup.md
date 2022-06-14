@@ -1,4 +1,7 @@
 # AutoSort Setup
+AutoSort is pretty simple to setup and has several options to customize how it sorts the folder.
+
+To set AS up, first pick your source and destination folders. Then, go to Settings and enable AutoSort. All the default settings are probably what most people would use, but I recommend checking them ↓ out anyways.
 
 # AutoSort Settings
 
