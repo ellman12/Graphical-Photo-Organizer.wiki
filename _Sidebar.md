@@ -12,12 +12,12 @@
 
 ## Manual Sorting Setup
 
+# AutoSort
+
+## AutoSort Setup
+
 # GPO Settings
 
 ## General Settings
 
 ## [AutoSort Settings](https://github.com/ellman12/Graphical-Photo-Organizer/wiki/AutoSort-Settings)
-
-# AutoSort
-
-## AutoSort Setup
