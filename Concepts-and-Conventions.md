@@ -1,2 +1,2 @@
 # What Is Date Taken?
-Date Taken represents the date and time a particular photo or video was taken. Having Date Taken data—and also having it be correct—is absolutely essential to keep your photos and videos organized. 
+Date Taken represents the date and time a particular photo or video was taken. Having Date Taken data—and also having it be correct—is absolutely essential for keeping your photos and videos organized.
