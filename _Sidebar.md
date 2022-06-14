@@ -8,9 +8,9 @@
 
 ## [Sorted Folder Structure](https://github.com/ellman12/Graphical-Photo-Organizer/wiki/Sorted-Folder-Structure)
 
-# Manual Sorting
+# [Manual Sorting](https://github.com/ellman12/Graphical-Photo-Organizer/wiki/Manual-Sorting)
 
-## Manual Sorting Setup
+## [Manual Sorting Setup](https://github.com/ellman12/Graphical-Photo-Organizer/wiki/Manual-Sorting-Setup)
 
 # AutoSort
 
