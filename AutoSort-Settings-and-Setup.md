@@ -1,6 +1,6 @@
 # AutoSort Setup
 
-$ AutoSort Settings
+# AutoSort Settings
 
 ## Action to Take When no Date Taken Found
 There are three different actions AutoSort can taken when it encounters an item with an Unknown Date Taken.
