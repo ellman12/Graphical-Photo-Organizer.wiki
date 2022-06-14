@@ -14,7 +14,7 @@
 
 # [GPO Settings](https://github.com/ellman12/Graphical-Photo-Organizer/wiki/GPO-Settings)
 
-## General Settings
+## [General Settings](https://github.com/ellman12/Graphical-Photo-Organizer/wiki/General-Settings)
 
 # [AutoSort](https://github.com/ellman12/Graphical-Photo-Organizer/wiki/AutoSort)
 
