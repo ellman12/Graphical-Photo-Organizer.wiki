@@ -9,4 +9,4 @@ If this is enabled, when the current item is sorted, if you changed what its Dat
 If this setting is disabled, the item's internal DT metadata will not be affected.
 
 ## Update DT Metadata If Has None, but Has Filename DT
-If this is enabled, if the current item _does not_ currently have internal DT metadata but it _does_ have a filename Date Taken, when the item is sorted, its internal DT metadata will be updated with the DT from the filename. If this is off or if the item already had metadata DT (_not_ from the filename), this setting has no effect.
+If this is enabled, if the current item _does not_ currently have internal DT metadata but it _does_ have a filename Date Taken, when the item is sorted, its internal DT metadata will be updated with the DT from the filename. If this is off or the item had metadata DT (_not_ from the filename), this setting has no effect.
