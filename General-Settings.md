@@ -11,4 +11,5 @@ This should always be enabled, because if you give this item a new Date Taken in
 
 ## Update DT Metadata If Has None, but Has Filename DT
 If this is enabled, if the current item _does not_ currently have internal DT metadata but it _does_ have a filename Date Taken, when the item is sorted, its internal DT metadata will be updated with the DT from the filename. If this is off or the item had metadata DT (_not_ from the filename), this setting has no effect.<br>
-This setting was made for when you have a file with a name like `IMG_20210512_120126.jpg` which has a recognizable filename timestamp, but no internal DT metadata.
+This setting was made for when you have a file with a name like `IMG_20210512_120126.jpg` which has a recognizable filename timestamp, but no internal DT metadata. If this setting was enabled, the metadata would get assigned to `5/12/2021 12:01:26`<br>
+This setting should also always be on, because having internal DT metadata is important, especially if these files are going to be sent to someone else or uploaded to something like Google Photos.
