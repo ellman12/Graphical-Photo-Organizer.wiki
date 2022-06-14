@@ -1,0 +1,1 @@
+For a basic Manual Sorting session, there isn't a ton of setup required. Just pick your source and destination folders, click begin, and you're ready to go. You don't really need to change any of the [Settings](https://github.com/ellman12/Graphical-Photo-Organizer/wiki/GPO-Settings) to do Manual Sorting; however, I recommend checking out the settings before you start sorting.
