@@ -16,7 +16,7 @@
 
 ## AutoSort Setup
 
-# GPO Settings
+# [GPO Settings](https://github.com/ellman12/Graphical-Photo-Organizer/wiki/GPO-Settings)
 
 ## General Settings
 
