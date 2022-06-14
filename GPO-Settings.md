@@ -1,2 +1,2 @@
 The Settings window has a lot of things you can change to alter how GPO works. Most of them should be pretty obvious. They are divided into two sections: [General Settings](https://github.com/ellman12/Graphical-Photo-Organizer/wiki/General-Settings), and [AutoSort Settings](https://github.com/ellman12/Graphical-Photo-Organizer/wiki/AutoSort-Settings-and-Setup).<br>
-![settings](https://user-images.githubusercontent.com/56001219/173256485-773bc3a6-f64f-496a-adf7-e667b18cae85.png)
+![image](https://user-images.githubusercontent.com/56001219/173622721-48df6038-4936-4846-8a0e-df2c9e3d245a.png)
