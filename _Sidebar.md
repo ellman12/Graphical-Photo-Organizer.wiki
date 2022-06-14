@@ -2,7 +2,7 @@
 
 # [Getting Started](https://github.com/ellman12/Graphical-Photo-Organizer/wiki/Getting-Started)
 
-# Concepts and Conventions
+# [Concepts and Conventions](https://github.com/ellman12/Graphical-Photo-Organizer/wiki/Concepts-and-Conventions)
 
 ## [How Date Taken Is Read and Updated](https://github.com/ellman12/Graphical-Photo-Organizer/wiki/How-Date-Taken-Is-Read-and-Updated)
 
